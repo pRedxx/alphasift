@@ -2,121 +2,121 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>AlphaSift · Quantitative Discovery &amp; Track Record</title>
   <subtitle>Multi-market YAML screening, empirical pattern radar, and T+5/T+10/T+20 audited excess returns.</subtitle>
-  <id>https://alphasift.zhulinsen.tech/</id>
-  <link href="https://alphasift.zhulinsen.tech/" rel="alternate" type="text/html"/>
-  <link href="https://alphasift.zhulinsen.tech/site/feed.xml" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-10T22:35:52+00:00</updated>
+  <id>https://predxx.github.io/alphasift/</id>
+  <link href="https://predxx.github.io/alphasift/" rel="alternate" type="text/html"/>
+  <link href="https://predxx.github.io/alphasift/site/feed.xml" rel="self" type="application/atom+xml"/>
+  <updated>2026-12-12T03:41:54+00:00</updated>
   <author><name>AlphaSift</name></author>
   <entry>
-    <id>https://alphasift.zhulinsen.tech/#day-2026-12-10</id>
-    <title>AlphaSift · 2026-12-10 · 27 runs</title>
-    <link href="https://alphasift.zhulinsen.tech/" rel="alternate" type="text/html"/>
-    <updated>2026-12-10T22:35:52+00:00</updated>
-    <summary>27 strategy runs recorded on 2026-12-10. T+5 leader (KR): 全球低估值 (+2.64% excess, n=85, beat 68%). CN brief: A股处于启动阶段，全市场上涨率达83.71%，低估值防守与缩量回踩品种展现跨策略共识</summary>
-    <content type="html">&lt;p&gt;27 strategy runs recorded on 2026-12-10. T+5 leader (KR): 全球低估值 (+2.64% excess, n=85, beat 68%). CN brief: A股处于启动阶段，全市场上涨率达83.71%，低估值防守与缩量回踩品种展现跨策略共识&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;CN&lt;/b&gt; (均衡多因子): 002011 盾安环境, 000960 锡业股份, 600398 海澜之家&lt;/li&gt;&lt;li&gt;&lt;b&gt;HK&lt;/b&gt; (全球低估值): 0267.HK CITIC Limited, 1800.HK China Communications Construction Company Limited, 1398.HK Industrial and Commercial Bank of China Limited&lt;/li&gt;&lt;li&gt;&lt;b&gt;IN&lt;/b&gt; (全球低估值): ONGC.NS Oil and Natural Gas Corporation Limited, IOC.NS Indian Oil Corporation Limited, CANBK.NS Canara Bank&lt;/li&gt;&lt;li&gt;&lt;b&gt;JP&lt;/b&gt; (全球低估值): 9501.T Tokyo Electric Power Company Holdings, Incorporated, 7261.T Mazda Motor Corporation, 5020.T ENEOS Holdings, Inc.&lt;/li&gt;&lt;li&gt;&lt;b&gt;KR&lt;/b&gt; (全球低估值): 015760.KS Korea Electric Power Corporation, 078930.KS GS Holdings Corp., 002380.KS KCC Corporation&lt;/li&gt;&lt;li&gt;&lt;b&gt;TW&lt;/b&gt; (全球低估值): 2603.TW Evergreen Marine Corporation (Taiwan) Ltd., 2615.TW Wan Hai Lines Ltd., 1605.TW Walsin Lihwa Corporation&lt;/li&gt;&lt;li&gt;&lt;b&gt;US&lt;/b&gt; (全球低估值): CTVA Corteva, Inc., PBR-A Petróleo Brasileiro S.A. - Petrobras, PBR Petróleo Brasileiro S.A. - Petrobras&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://alphasift.zhulinsen.tech/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://alphasift.zhulinsen.tech/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
+    <id>https://predxx.github.io/alphasift/#day-2026-12-11</id>
+    <title>AlphaSift · 2026-12-11 · 15 runs</title>
+    <link href="https://predxx.github.io/alphasift/" rel="alternate" type="text/html"/>
+    <updated>2026-12-12T03:41:54+00:00</updated>
+    <summary>15 strategy runs recorded on 2026-12-11. T+5 leader (KR): 全球低估值 (+2.69% excess, n=90, beat 69%). CN brief: 【旧包降级】盘面处于启动阶段，上涨 52.4%（中位数 +0.17%），涨跌停 57/4（封板率 73.1%），公告排雷命中 1 只预警</summary>
+    <content type="html">&lt;p&gt;15 strategy runs recorded on 2026-12-11. T+5 leader (KR): 全球低估值 (+2.69% excess, n=90, beat 69%). CN brief: 【旧包降级】盘面处于启动阶段，上涨 52.4%（中位数 +0.17%），涨跌停 57/4（封板率 73.1%），公告排雷命中 1 只预警&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;HK&lt;/b&gt; (全球低估值): 0267.HK CITIC Limited, 1800.HK China Communications Construction Company Limited, 3988.HK Bank of China Limited&lt;/li&gt;&lt;li&gt;&lt;b&gt;IN&lt;/b&gt; (全球低估值): ONGC.NS Oil and Natural Gas Corporation Limited, BANKINDIA.NS Bank of India, PFC.NS Power Finance Corporation Limited&lt;/li&gt;&lt;li&gt;&lt;b&gt;JP&lt;/b&gt; (全球低估值): 7261.T Mazda Motor Corporation, 5401.T Nippon Steel Corporation, 9501.T Tokyo Electric Power Company Holdings, Incorporated&lt;/li&gt;&lt;li&gt;&lt;b&gt;KR&lt;/b&gt; (全球低估值): 015760.KS Korea Electric Power Corporation, 000270.KS Kia Corporation, 036460.KS Korea Gas Corporation&lt;/li&gt;&lt;li&gt;&lt;b&gt;TW&lt;/b&gt; (全球低估值): 2603.TW Evergreen Marine Corporation (Taiwan) Ltd., 2615.TW Wan Hai Lines Ltd., 9904.TW Pou Chen Corporation&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://predxx.github.io/alphasift/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://predxx.github.io/alphasift/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>https://alphasift.zhulinsen.tech/#day-2026-12-09</id>
+    <id>https://predxx.github.io/alphasift/#day-2026-12-10</id>
+    <title>AlphaSift · 2026-12-10 · 27 runs</title>
+    <link href="https://predxx.github.io/alphasift/" rel="alternate" type="text/html"/>
+    <updated>2026-12-10T18:30:00+08:00</updated>
+    <summary>27 strategy runs recorded on 2026-12-10.</summary>
+    <content type="html">&lt;p&gt;27 strategy runs recorded on 2026-12-10.&lt;/p&gt;&lt;p&gt;&lt;a href="https://predxx.github.io/alphasift/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://predxx.github.io/alphasift/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://predxx.github.io/alphasift/#day-2026-12-09</id>
     <title>AlphaSift · 2026-12-09 · 27 runs</title>
-    <link href="https://alphasift.zhulinsen.tech/" rel="alternate" type="text/html"/>
+    <link href="https://predxx.github.io/alphasift/" rel="alternate" type="text/html"/>
     <updated>2026-12-09T18:30:00+08:00</updated>
     <summary>27 strategy runs recorded on 2026-12-09.</summary>
-    <content type="html">&lt;p&gt;27 strategy runs recorded on 2026-12-09.&lt;/p&gt;&lt;p&gt;&lt;a href="https://alphasift.zhulinsen.tech/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://alphasift.zhulinsen.tech/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;27 strategy runs recorded on 2026-12-09.&lt;/p&gt;&lt;p&gt;&lt;a href="https://predxx.github.io/alphasift/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://predxx.github.io/alphasift/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>https://alphasift.zhulinsen.tech/#day-2026-12-08</id>
+    <id>https://predxx.github.io/alphasift/#day-2026-12-08</id>
     <title>AlphaSift · 2026-12-08 · 27 runs</title>
-    <link href="https://alphasift.zhulinsen.tech/" rel="alternate" type="text/html"/>
+    <link href="https://predxx.github.io/alphasift/" rel="alternate" type="text/html"/>
     <updated>2026-12-08T18:30:00+08:00</updated>
     <summary>27 strategy runs recorded on 2026-12-08.</summary>
-    <content type="html">&lt;p&gt;27 strategy runs recorded on 2026-12-08.&lt;/p&gt;&lt;p&gt;&lt;a href="https://alphasift.zhulinsen.tech/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://alphasift.zhulinsen.tech/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;27 strategy runs recorded on 2026-12-08.&lt;/p&gt;&lt;p&gt;&lt;a href="https://predxx.github.io/alphasift/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://predxx.github.io/alphasift/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>https://alphasift.zhulinsen.tech/#day-2026-12-07</id>
+    <id>https://predxx.github.io/alphasift/#day-2026-12-07</id>
     <title>AlphaSift · 2026-12-07 · 27 runs</title>
-    <link href="https://alphasift.zhulinsen.tech/" rel="alternate" type="text/html"/>
+    <link href="https://predxx.github.io/alphasift/" rel="alternate" type="text/html"/>
     <updated>2026-12-07T18:30:00+08:00</updated>
     <summary>27 strategy runs recorded on 2026-12-07.</summary>
-    <content type="html">&lt;p&gt;27 strategy runs recorded on 2026-12-07.&lt;/p&gt;&lt;p&gt;&lt;a href="https://alphasift.zhulinsen.tech/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://alphasift.zhulinsen.tech/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;27 strategy runs recorded on 2026-12-07.&lt;/p&gt;&lt;p&gt;&lt;a href="https://predxx.github.io/alphasift/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://predxx.github.io/alphasift/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>https://alphasift.zhulinsen.tech/#day-2026-12-04</id>
+    <id>https://predxx.github.io/alphasift/#day-2026-12-04</id>
     <title>AlphaSift · 2026-12-04 · 27 runs</title>
-    <link href="https://alphasift.zhulinsen.tech/" rel="alternate" type="text/html"/>
+    <link href="https://predxx.github.io/alphasift/" rel="alternate" type="text/html"/>
     <updated>2026-12-04T18:30:00+08:00</updated>
     <summary>27 strategy runs recorded on 2026-12-04.</summary>
-    <content type="html">&lt;p&gt;27 strategy runs recorded on 2026-12-04.&lt;/p&gt;&lt;p&gt;&lt;a href="https://alphasift.zhulinsen.tech/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://alphasift.zhulinsen.tech/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;27 strategy runs recorded on 2026-12-04.&lt;/p&gt;&lt;p&gt;&lt;a href="https://predxx.github.io/alphasift/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://predxx.github.io/alphasift/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>https://alphasift.zhulinsen.tech/#day-2026-12-03</id>
+    <id>https://predxx.github.io/alphasift/#day-2026-12-03</id>
     <title>AlphaSift · 2026-12-03 · 26 runs</title>
-    <link href="https://alphasift.zhulinsen.tech/" rel="alternate" type="text/html"/>
+    <link href="https://predxx.github.io/alphasift/" rel="alternate" type="text/html"/>
     <updated>2026-12-03T18:30:00+08:00</updated>
     <summary>26 strategy runs recorded on 2026-12-03.</summary>
-    <content type="html">&lt;p&gt;26 strategy runs recorded on 2026-12-03.&lt;/p&gt;&lt;p&gt;&lt;a href="https://alphasift.zhulinsen.tech/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://alphasift.zhulinsen.tech/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;26 strategy runs recorded on 2026-12-03.&lt;/p&gt;&lt;p&gt;&lt;a href="https://predxx.github.io/alphasift/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://predxx.github.io/alphasift/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>https://alphasift.zhulinsen.tech/#day-2026-12-02</id>
+    <id>https://predxx.github.io/alphasift/#day-2026-12-02</id>
     <title>AlphaSift · 2026-12-02 · 26 runs</title>
-    <link href="https://alphasift.zhulinsen.tech/" rel="alternate" type="text/html"/>
+    <link href="https://predxx.github.io/alphasift/" rel="alternate" type="text/html"/>
     <updated>2026-12-02T18:30:00+08:00</updated>
     <summary>26 strategy runs recorded on 2026-12-02.</summary>
-    <content type="html">&lt;p&gt;26 strategy runs recorded on 2026-12-02.&lt;/p&gt;&lt;p&gt;&lt;a href="https://alphasift.zhulinsen.tech/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://alphasift.zhulinsen.tech/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;26 strategy runs recorded on 2026-12-02.&lt;/p&gt;&lt;p&gt;&lt;a href="https://predxx.github.io/alphasift/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://predxx.github.io/alphasift/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>https://alphasift.zhulinsen.tech/#day-2026-12-01</id>
+    <id>https://predxx.github.io/alphasift/#day-2026-12-01</id>
     <title>AlphaSift · 2026-12-01 · 27 runs</title>
-    <link href="https://alphasift.zhulinsen.tech/" rel="alternate" type="text/html"/>
+    <link href="https://predxx.github.io/alphasift/" rel="alternate" type="text/html"/>
     <updated>2026-12-01T18:30:00+08:00</updated>
     <summary>27 strategy runs recorded on 2026-12-01.</summary>
-    <content type="html">&lt;p&gt;27 strategy runs recorded on 2026-12-01.&lt;/p&gt;&lt;p&gt;&lt;a href="https://alphasift.zhulinsen.tech/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://alphasift.zhulinsen.tech/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;27 strategy runs recorded on 2026-12-01.&lt;/p&gt;&lt;p&gt;&lt;a href="https://predxx.github.io/alphasift/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://predxx.github.io/alphasift/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>https://alphasift.zhulinsen.tech/#day-2026-11-30</id>
+    <id>https://predxx.github.io/alphasift/#day-2026-11-30</id>
     <title>AlphaSift · 2026-11-30 · 27 runs</title>
-    <link href="https://alphasift.zhulinsen.tech/" rel="alternate" type="text/html"/>
+    <link href="https://predxx.github.io/alphasift/" rel="alternate" type="text/html"/>
     <updated>2026-11-30T18:30:00+08:00</updated>
     <summary>27 strategy runs recorded on 2026-11-30.</summary>
-    <content type="html">&lt;p&gt;27 strategy runs recorded on 2026-11-30.&lt;/p&gt;&lt;p&gt;&lt;a href="https://alphasift.zhulinsen.tech/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://alphasift.zhulinsen.tech/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;27 strategy runs recorded on 2026-11-30.&lt;/p&gt;&lt;p&gt;&lt;a href="https://predxx.github.io/alphasift/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://predxx.github.io/alphasift/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>https://alphasift.zhulinsen.tech/#day-2026-11-27</id>
+    <id>https://predxx.github.io/alphasift/#day-2026-11-27</id>
     <title>AlphaSift · 2026-11-27 · 26 runs</title>
-    <link href="https://alphasift.zhulinsen.tech/" rel="alternate" type="text/html"/>
+    <link href="https://predxx.github.io/alphasift/" rel="alternate" type="text/html"/>
     <updated>2026-11-27T18:30:00+08:00</updated>
     <summary>26 strategy runs recorded on 2026-11-27.</summary>
-    <content type="html">&lt;p&gt;26 strategy runs recorded on 2026-11-27.&lt;/p&gt;&lt;p&gt;&lt;a href="https://alphasift.zhulinsen.tech/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://alphasift.zhulinsen.tech/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;26 strategy runs recorded on 2026-11-27.&lt;/p&gt;&lt;p&gt;&lt;a href="https://predxx.github.io/alphasift/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://predxx.github.io/alphasift/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>https://alphasift.zhulinsen.tech/#day-2026-11-26</id>
+    <id>https://predxx.github.io/alphasift/#day-2026-11-26</id>
     <title>AlphaSift · 2026-11-26 · 24 runs</title>
-    <link href="https://alphasift.zhulinsen.tech/" rel="alternate" type="text/html"/>
+    <link href="https://predxx.github.io/alphasift/" rel="alternate" type="text/html"/>
     <updated>2026-11-26T18:30:00+08:00</updated>
     <summary>24 strategy runs recorded on 2026-11-26.</summary>
-    <content type="html">&lt;p&gt;24 strategy runs recorded on 2026-11-26.&lt;/p&gt;&lt;p&gt;&lt;a href="https://alphasift.zhulinsen.tech/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://alphasift.zhulinsen.tech/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;24 strategy runs recorded on 2026-11-26.&lt;/p&gt;&lt;p&gt;&lt;a href="https://predxx.github.io/alphasift/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://predxx.github.io/alphasift/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>https://alphasift.zhulinsen.tech/#day-2026-11-25</id>
+    <id>https://predxx.github.io/alphasift/#day-2026-11-25</id>
     <title>AlphaSift · 2026-11-25 · 26 runs</title>
-    <link href="https://alphasift.zhulinsen.tech/" rel="alternate" type="text/html"/>
+    <link href="https://predxx.github.io/alphasift/" rel="alternate" type="text/html"/>
     <updated>2026-11-25T18:30:00+08:00</updated>
     <summary>26 strategy runs recorded on 2026-11-25.</summary>
-    <content type="html">&lt;p&gt;26 strategy runs recorded on 2026-11-25.&lt;/p&gt;&lt;p&gt;&lt;a href="https://alphasift.zhulinsen.tech/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://alphasift.zhulinsen.tech/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;26 strategy runs recorded on 2026-11-25.&lt;/p&gt;&lt;p&gt;&lt;a href="https://predxx.github.io/alphasift/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://predxx.github.io/alphasift/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>https://alphasift.zhulinsen.tech/#day-2026-11-24</id>
+    <id>https://predxx.github.io/alphasift/#day-2026-11-24</id>
     <title>AlphaSift · 2026-11-24 · 25 runs</title>
-    <link href="https://alphasift.zhulinsen.tech/" rel="alternate" type="text/html"/>
+    <link href="https://predxx.github.io/alphasift/" rel="alternate" type="text/html"/>
     <updated>2026-11-24T18:30:00+08:00</updated>
     <summary>25 strategy runs recorded on 2026-11-24.</summary>
-    <content type="html">&lt;p&gt;25 strategy runs recorded on 2026-11-24.&lt;/p&gt;&lt;p&gt;&lt;a href="https://alphasift.zhulinsen.tech/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://alphasift.zhulinsen.tech/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://alphasift.zhulinsen.tech/#day-2026-11-23</id>
-    <title>AlphaSift · 2026-11-23 · 20 runs</title>
-    <link href="https://alphasift.zhulinsen.tech/" rel="alternate" type="text/html"/>
-    <updated>2026-11-23T18:30:00+08:00</updated>
-    <summary>20 strategy runs recorded on 2026-11-23.</summary>
-    <content type="html">&lt;p&gt;20 strategy runs recorded on 2026-11-23.&lt;/p&gt;&lt;p&gt;&lt;a href="https://alphasift.zhulinsen.tech/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://alphasift.zhulinsen.tech/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;25 strategy runs recorded on 2026-11-24.&lt;/p&gt;&lt;p&gt;&lt;a href="https://predxx.github.io/alphasift/"&gt;Live Dashboard&lt;/a&gt; · &lt;a href="https://predxx.github.io/alphasift/site/daily_report.html"&gt;CN Daily Report&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alphasift.zhulinsen.tech/sitemap.xml
+Sitemap: https://predxx.github.io/alphasift/sitemap.xml
