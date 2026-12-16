@@ -2,7 +2,7 @@
 
 Every trading day after the close, a GitHub Action runs each built-in strategy with `--no-llm --save-run` and commits the saved run here. Picks are never edited afterwards; the git history is the timestamped record. Each pick is then measured at T+5 / T+10 / T+20 trading days against its market benchmark.
 
-**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2026-12-15T16:10:51+00:00 · 532 saved runs
+**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2026-12-16T04:53:24+00:00 · 537 saved runs
 
 > For research only, not investment advice. From 2026-11-21, entry uses `next_open` (explicitly tracking one-price limit-up untradable blocks); legacy pre-switch runs used signal-day `close`. Returns deduct round-trip costs, ignore dividends, and small samples are noisy.
 
@@ -30,17 +30,27 @@ Every trading day after the close, a GitHub Action runs each built-in strategy w
 | cn | 缩量回踩 | 24 | 99 | +0.48% | 60% | 24 | +0.26% | 62% |
 | cn | 放量突破 [AI] | 7 | 16 | +3.15% | 81% | 0 | – | – |
 | cn | 放量突破 | 24 | 42 | -1.64% | 48% | 18 | +4.13% | 56% |
-| hk | 全球低估值 | 24 | 100 | +0.51% | 55% | 25 | +1.63% | 56% |
-| in | 全球低估值 | 23 | 90 | -0.67% | 38% | 14 | -3.96% | 14% |
-| jp | 全球低估值 | 23 | 95 | -0.05% | 49% | 20 | -1.13% | 55% |
-| kr | 全球低估值 | 24 | 100 | +2.42% | 67% | 25 | +6.75% | 84% |
-| tw | 全球低估值 | 24 | 100 | +0.86% | 56% | 25 | +2.37% | 68% |
+| hk | 全球低估值 | 25 | 95 | +0.45% | 54% | 25 | +1.63% | 56% |
+| in | 全球低估值 | 24 | 90 | -0.67% | 38% | 14 | -3.96% | 14% |
+| jp | 全球低估值 | 24 | 90 | -0.29% | 48% | 20 | -1.13% | 55% |
+| kr | 全球低估值 | 25 | 95 | +2.60% | 68% | 25 | +6.75% | 84% |
+| tw | 全球低估值 | 25 | 95 | +0.65% | 54% | 25 | +2.37% | 68% |
 | us | 全球低估值 | 23 | 90 | +0.33% | 48% | 15 | +1.90% | 60% |
 | us | US Momentum Quality | 23 | 90 | +0.04% | 57% | 15 | -0.20% | 47% |
 
 ## Latest session
 
-- **asia** finished 2026-12-15T08:01:39+00:00: 15/15 strategies ok
+- **asia** finished 2026-12-16T04:52:28+00:00: 5/15 strategies ok
+  - cn balanced_alpha: failed stale CN snapshot quote_date 2026-12-15 < 2026-12-16
+  - cn blue_chip_income: failed stale CN snapshot quote_date 2026-12-15 < 2026-12-16
+  - cn capital_heat: failed stale CN snapshot quote_date 2026-12-15 < 2026-12-16
+  - cn dual_low: failed stale CN snapshot quote_date 2026-12-15 < 2026-12-16
+  - cn low_volatility_quality: failed stale CN snapshot quote_date 2026-12-15 < 2026-12-16
+  - cn momentum_quality: failed stale CN snapshot quote_date 2026-12-15 < 2026-12-16
+  - cn oversold_reversal: failed stale CN snapshot quote_date 2026-12-15 < 2026-12-16
+  - cn quality_value: failed stale CN snapshot quote_date 2026-12-15 < 2026-12-16
+  - cn shrink_pullback: failed stale CN snapshot quote_date 2026-12-15 < 2026-12-16
+  - cn volume_breakout: failed stale CN snapshot quote_date 2026-12-15 < 2026-12-16
 - **us** finished 2026-12-15T16:10:29+00:00: 2/2 strategies ok
 
 Raw runs: [`data/runs/`](data/runs) · derived site data: [`site/`](site)
