@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "run_id": "f64de5fe612d",
+  "strategy": "us_momentum_quality",
+  "market": "us",
+  "strategy_version": "1.1",
+  "strategy_category": "framework",
+  "created_at": "2026-12-25T02:43:40.284353+00:00",
+  "picks": 5,
+  "snapshot_count": 2369,
+  "after_filter_count": 1213,
+  "snapshot_source": "yahoo_screener",
+  "source_error_count": 1,
+  "source_errors": [
+    "yahoo_screener sector Technology: Failed to perform, curl: (28) Operation timed out after 30001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+  ],
+  "degradation_count": 1,
+  "degradation": [
+    "Snapshot source fallback: yahoo_screener sector Technology: Failed to perform, curl: (28) Operation timed out after 30001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+  ],
+  "llm_ranked": false,
+  "llm_coverage": null,
+  "daily_enriched": false,
+  "daily_enrich_count": 0,
+  "daily_source_counts": {},
+  "daily_quality_flag_counts": {},
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "path": "track/data/runs/f64de5fe612d.json",
+  "report_path": "track/data/runs/f64de5fe612d.md"
+}
